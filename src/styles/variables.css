@@ -1,0 +1,84 @@
+/* ============================================
+   RIVA BAIG PORTFOLIO — DESIGN TOKENS
+   ============================================ */
+
+:root {
+  /* Primary Colours */
+  --lavender-grey: #D9D5DC;
+  --dusty-mauve: #B68E9C;
+  --muted-rose: #C78D98;
+  --deep-burgundy: #641D35;
+  --wine-red: #801C38;
+  --dark-crimson: #9D243B;
+  --near-black: #171518;
+
+  /* Supporting Colours */
+  --warm-ivory: #F2EAE0;
+  --soft-beige: #D9CBBF;
+  --muted-charcoal: #29262A;
+
+  /* Semantic Tokens */
+  --bg-primary: var(--lavender-grey);
+  --bg-dark: var(--near-black);
+  --bg-warm: var(--warm-ivory);
+  --text-primary: var(--near-black);
+  --text-light: var(--warm-ivory);
+  --text-muted: var(--muted-charcoal);
+  --accent: var(--deep-burgundy);
+  --accent-hover: var(--wine-red);
+  --accent-active: var(--dark-crimson);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', 'Georgia', serif;
+  --font-sans: 'DM Sans', 'Helvetica Neue', 'Arial', sans-serif;
+
+  --fs-display: clamp(3.5rem, 8vw, 8rem);
+  --fs-h1: clamp(2.5rem, 5vw, 5rem);
+  --fs-h2: clamp(2rem, 3.5vw, 3.5rem);
+  --fs-h3: clamp(1.5rem, 2.5vw, 2.25rem);
+  --fs-h4: clamp(1.25rem, 2vw, 1.75rem);
+  --fs-body: clamp(0.95rem, 1.1vw, 1.125rem);
+  --fs-small: clamp(0.8rem, 0.9vw, 0.9rem);
+  --fs-caption: clamp(0.7rem, 0.8vw, 0.8rem);
+
+  --lh-tight: 1.05;
+  --lh-heading: 1.15;
+  --lh-body: 1.65;
+
+  --ls-wide: 0.08em;
+  --ls-wider: 0.15em;
+  --ls-widest: 0.25em;
+
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+  --space-xl: 6rem;
+  --space-2xl: 10rem;
+
+  /* Transitions */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 0.2s;
+  --duration-normal: 0.4s;
+  --duration-slow: 0.8s;
+  --duration-slower: 1.2s;
+
+  /* Layout */
+  --max-width: 1440px;
+  --nav-height: 72px;
+  --border-thin: 1px solid rgba(23, 21, 24, 0.1);
+  --border-dark: 1px solid rgba(242, 234, 224, 0.15);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0.01s;
+    --duration-normal: 0.01s;
+    --duration-slow: 0.01s;
+    --duration-slower: 0.01s;
+  }
+}
+

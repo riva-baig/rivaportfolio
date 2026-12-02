@@ -1,0 +1,292 @@
+/* ============================================================
+   CONTACT PAGE — EDITORIAL CORRESPONDENCE
+   ============================================================ */
+
+.contact-page {
+  background-color: var(--lavender-grey);
+  color: var(--near-black);
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+  padding-top: var(--nav-height);
+}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.contact-hero {
+  padding: 5.5rem 0 4.5rem 0;
+  border-bottom: 1px solid rgba(23, 21, 24, 0.1);
+  background: linear-gradient(180deg, var(--lavender-grey) 0%, #E2DFE5 100%);
+}
+
+.contact-hero__container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 clamp(1.5rem, 4vw, 4rem);
+}
+
+.contact-eyebrow {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--deep-burgundy);
+  font-weight: 600;
+  margin-bottom: 1.25rem;
+}
+
+.contact-hero__title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.8rem, 6vw, 5.5rem);
+  font-weight: 300;
+  line-height: 1.05;
+  color: var(--near-black);
+  margin-bottom: 1.5rem;
+}
+
+.contact-hero__lead {
+  font-family: var(--font-sans);
+  font-size: clamp(1.05rem, 1.2vw, 1.25rem);
+  line-height: 1.7;
+  color: rgba(23, 21, 24, 0.85);
+  max-width: 780px;
+}
+
+/* ============================================================
+   MAIN CONTENT & GRID
+   ============================================================ */
+.contact-main {
+  padding: 6.5rem 0 9rem 0;
+  background-color: var(--warm-ivory);
+}
+
+.contact-main__container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 clamp(1.5rem, 4vw, 4rem);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 42% 58%;
+  gap: clamp(2.5rem, 5vw, 6rem);
+  align-items: start;
+}
+
+@media (max-width: 960px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+}
+
+.contact-subhead {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--deep-burgundy);
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.contact-info__title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.2rem, 3.5vw, 3.2rem);
+  font-weight: 400;
+  color: var(--near-black);
+  margin-bottom: 1rem;
+}
+
+.contact-info__p {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.65;
+  color: rgba(23, 21, 24, 0.8);
+  margin-bottom: 2.5rem;
+}
+
+.contact-channels {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  margin-bottom: 3.5rem;
+}
+
+.contact-channel {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-channel__label {
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--deep-burgundy);
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.contact-channel__val {
+  font-family: var(--font-sans);
+  font-size: 1.05rem;
+  color: var(--near-black);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.contact-channel__val:hover {
+  color: var(--deep-burgundy);
+}
+
+.contact-box-editorial {
+  padding: 2rem;
+  background-color: rgba(217, 213, 220, 0.4);
+  border-left: 2px solid var(--deep-burgundy);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.contact-box-editorial__quote {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-style: italic;
+  color: var(--near-black);
+  line-height: 1.4;
+}
+
+.contact-box-editorial__author {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--deep-burgundy);
+  font-weight: 600;
+}
+
+/* ============================================================
+   CONTACT FORM
+   ============================================================ */
+.contact-card {
+  background-color: #FFFFFF;
+  border: 1px solid rgba(23, 21, 24, 0.1);
+  padding: clamp(2.5rem, 4vw, 4rem);
+  box-shadow: 0 16px 36px -10px rgba(23, 21, 24, 0.06);
+}
+
+.contact-card__heading {
+  font-family: var(--font-serif);
+  font-size: 2.2rem;
+  font-weight: 400;
+  color: var(--near-black);
+  margin-bottom: 0.35rem;
+}
+
+.contact-card__sub {
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  color: rgba(23, 21, 24, 0.65);
+  margin-bottom: 2rem;
+}
+
+.contact-alert {
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.75rem;
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  line-height: 1.5;
+  border-radius: 2px;
+}
+
+.contact-alert--success {
+  background-color: #EBF7EE;
+  color: #1A5928;
+  border: 1px solid #C3E7C9;
+}
+
+.contact-alert--error {
+  background-color: #FDF0F0;
+  color: #9D243B;
+  border: 1px solid #F5C6CB;
+}
+
+.contact-field {
+  margin-bottom: 1.5rem;
+}
+
+.contact-label {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--near-black);
+  margin-bottom: 0.5rem;
+}
+
+.contact-req {
+  color: var(--deep-burgundy);
+}
+
+.contact-input,
+.contact-textarea {
+  width: 100%;
+  padding: 0.9rem 1.1rem;
+  font-family: var(--font-sans);
+  font-size: 0.98rem;
+  color: var(--near-black);
+  background-color: var(--warm-ivory);
+  border: 1px solid rgba(23, 21, 24, 0.15);
+  border-radius: 2px;
+  outline: none;
+  transition: all 0.25s ease;
+}
+
+.contact-input:focus,
+.contact-textarea:focus {
+  border-color: var(--deep-burgundy);
+  background-color: #FFFFFF;
+  box-shadow: 0 0 0 1px var(--deep-burgundy);
+}
+
+.contact-btn {
+  width: 100%;
+  padding: 1.15rem;
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 600;
+  border: none;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 0.5rem;
+}
+
+.contact-btn--primary {
+  background-color: var(--deep-burgundy);
+  color: var(--warm-ivory);
+}
+
+.contact-btn--primary:hover {
+  background-color: var(--wine-red);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -8px rgba(100, 29, 53, 0.3);
+}
+
+.contact-disclaimer {
+  margin-top: 1.25rem;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  color: rgba(23, 21, 24, 0.5);
+  text-align: center;
+}
+

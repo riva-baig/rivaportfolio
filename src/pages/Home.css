@@ -1,0 +1,610 @@
+/* ============================================================
+   HOME PAGE — EDITORIAL LUXURY STYLING
+   Inspired by Virginia Fitzgerald / Luxury Fine Arts Editorial
+   ============================================================ */
+
+.home-editorial {
+  background-color: var(--lavender-grey);
+  color: var(--near-black);
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+  padding-top: calc(var(--nav-height) + 1.5rem);
+}
+
+/* ============================================================
+   HERO EDITORIAL LAYOUT
+   ============================================================ */
+.home-hero {
+  position: relative;
+  width: 100%;
+  padding: 1.5rem 0 4rem 0;
+}
+
+.home-hero__container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 clamp(1.5rem, 4vw, 4rem);
+  display: grid;
+  grid-template-columns: 52% 48%;
+  column-gap: clamp(2rem, 4vw, 5rem);
+  position: relative;
+  align-items: start;
+}
+
+/* Left Margin Vertical Label */
+.home-hero__margin-label {
+  position: absolute;
+  left: 1.5rem;
+  top: 14rem;
+  transform: rotate(-90deg) translateX(-50%);
+  transform-origin: left top;
+  font-family: var(--font-sans);
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  color: rgba(23, 21, 24, 0.45);
+  display: none; /* revealed on wide screens */
+}
+
+@media (min-width: 1300px) {
+  .home-hero__margin-label {
+    display: block;
+  }
+}
+
+/* ---------------- Left Column ---------------- */
+.home-hero__left {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 2;
+}
+
+.home-hero__intro-block {
+  margin-bottom: clamp(2rem, 3.5vw, 3.5rem);
+}
+
+.home-hero__title {
+  font-family: var(--font-serif);
+  font-size: clamp(3.2rem, 6.5vw, 6.2rem);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+  color: var(--near-black);
+  margin-bottom: 1.25rem;
+}
+
+.home-hero__statement {
+  font-family: var(--font-sans);
+  font-size: clamp(0.95rem, 1.15vw, 1.15rem);
+  line-height: 1.65;
+  color: rgba(23, 21, 24, 0.85);
+  max-width: 480px;
+  margin-bottom: 1.5rem;
+  font-weight: 400;
+}
+
+.home-hero__submeta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--deep-burgundy);
+  font-weight: 500;
+}
+
+.home-hero__sep {
+  opacity: 0.4;
+}
+
+/* Landscape Framed Gallery Photograph */
+.home-hero__landscape-frame {
+  margin-top: 0.5rem;
+  width: 100%;
+  max-width: 580px;
+}
+
+.home-hero__image-wrapper {
+  position: relative;
+  width: 100%;
+  /* Landscape aspect ratio */
+  aspect-ratio: 16 / 10;
+  background-color: var(--near-black);
+  overflow: hidden;
+  border: 1px solid rgba(23, 21, 24, 0.18);
+  box-shadow: 0 16px 36px -12px rgba(23, 21, 24, 0.14);
+}
+
+.home-hero__landscape-img {
+  width: 100%;
+  height: 100%;
+  /* Intelligent crop: shows the framed photographs and the silhouette profile clearly */
+  object-fit: cover;
+  object-position: center 30%;
+  transition: transform 1.2s var(--ease-out-expo);
+  filter: contrast(1.03) saturate(1.02);
+}
+
+.home-hero__landscape-frame:hover .home-hero__landscape-img {
+  transform: scale(1.03);
+}
+
+.home-hero__landscape-matting {
+  position: absolute;
+  inset: 0;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  pointer-events: none;
+}
+
+.home-hero__caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.65rem;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  color: rgba(23, 21, 24, 0.55);
+  text-transform: uppercase;
+}
+
+.home-hero__caption-no {
+  font-weight: 600;
+  color: var(--deep-burgundy);
+}
+
+/* ---------------- Right Column ---------------- */
+.home-hero__right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  position: relative;
+  min-height: 580px;
+}
+
+/* Oversized Editorial Typography Composition */
+.home-hero__editorial-typo {
+  position: absolute;
+  right: 0;
+  top: 1.5rem;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  pointer-events: none;
+  user-select: none;
+}
+
+.home-hero__typo-line {
+  font-family: var(--font-serif);
+  font-size: clamp(4.5rem, 8.8vw, 9.5rem);
+  font-weight: 400;
+  line-height: 0.85;
+  color: var(--near-black);
+  letter-spacing: -0.03em;
+  text-align: right;
+  display: block;
+}
+
+.home-hero__typo-amp {
+  font-family: var(--font-serif);
+  font-size: clamp(2.5rem, 5vw, 5.5rem);
+  font-style: italic;
+  line-height: 0.85;
+  color: var(--deep-burgundy);
+  margin: -0.2rem 0.2rem;
+  align-self: center;
+}
+
+/* Vertical Sunset Photograph */
+.home-hero__portrait-frame {
+  width: 82%;
+  max-width: 440px;
+  margin-top: 5rem;
+  margin-right: 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+.home-hero__portrait-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 9 / 15;
+  background-color: var(--deep-burgundy);
+  overflow: hidden;
+  border: 1px solid rgba(23, 21, 24, 0.18);
+  box-shadow: 0 20px 48px -12px rgba(100, 29, 53, 0.2);
+}
+
+.home-hero__portrait-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  transition: transform 1.4s var(--ease-out-expo);
+  filter: contrast(1.05) saturate(1.08);
+}
+
+.home-hero__portrait-frame:hover .home-hero__portrait-img {
+  transform: scale(1.035);
+}
+
+.home-hero__portrait-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(217, 213, 220, 0.15) 0%,
+    transparent 35%,
+    rgba(23, 21, 24, 0.25) 100%
+  );
+  pointer-events: none;
+}
+
+/* ============================================================
+   DUAL IDENTITY PORTALS SECTION
+   ============================================================ */
+.home-portals {
+  padding: 6rem 0;
+  position: relative;
+  background: linear-gradient(
+    180deg,
+    var(--lavender-grey) 0%,
+    #ECE8EE 50%,
+    var(--lavender-grey) 100%
+  );
+  border-top: 1px solid rgba(23, 21, 24, 0.08);
+  border-bottom: 1px solid rgba(23, 21, 24, 0.08);
+}
+
+.home-portals__container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 clamp(1.5rem, 4vw, 4rem);
+}
+
+.home-portals__header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.home-portals__eyebrow {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--deep-burgundy);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.home-portals__heading {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.5vw, 3.4rem);
+  font-weight: 400;
+  color: var(--near-black);
+  margin-bottom: 1.25rem;
+}
+
+.home-portals__divider {
+  width: 48px;
+  height: 2px;
+  background-color: var(--deep-burgundy);
+  margin: 0 auto;
+}
+
+.home-portals__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(1.5rem, 3vw, 3.5rem);
+}
+
+/* Individual Portal Cards */
+.portal-card {
+  position: relative;
+  display: block;
+  background-color: var(--warm-ivory);
+  border-radius: 2px;
+  overflow: hidden;
+  padding: clamp(2.5rem, 4vw, 3.8rem);
+  text-decoration: none;
+  color: var(--near-black);
+  box-shadow: 0 12px 32px -8px rgba(23, 21, 24, 0.07);
+  transition: transform 0.6s var(--ease-out-expo), box-shadow 0.6s var(--ease-out-expo);
+  border: 1px solid rgba(23, 21, 24, 0.09);
+}
+
+.portal-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 24px 50px -12px rgba(100, 29, 53, 0.16);
+  border-color: rgba(100, 29, 53, 0.35);
+}
+
+.portal-card--art {
+  background: linear-gradient(145deg, #F9F6F0 0%, #EFE9E1 100%);
+}
+
+.portal-card--professional {
+  background: linear-gradient(145deg, #F6F3F7 0%, #E8E3EB 100%);
+}
+
+.portal-card__content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+}
+
+.portal-card__badge {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--deep-burgundy);
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+
+.portal-card__icon-wrap {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(100, 29, 53, 0.25);
+  border-radius: 50%;
+  color: var(--deep-burgundy);
+  margin-bottom: 1.75rem;
+  transition: all 0.5s var(--ease-out-expo);
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+.portal-card:hover .portal-card__icon-wrap {
+  background-color: var(--deep-burgundy);
+  color: var(--warm-ivory);
+  transform: rotate(6deg) scale(1.05);
+}
+
+.portal-card__icon {
+  width: 26px;
+  height: 26px;
+}
+
+.portal-card__title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.8rem, 2.5vw, 2.6rem);
+  font-weight: 400;
+  color: var(--near-black);
+  margin-bottom: 0.75rem;
+  line-height: 1.15;
+}
+
+.portal-card__desc {
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  color: rgba(23, 21, 24, 0.75);
+  line-height: 1.55;
+  margin-bottom: 2rem;
+}
+
+.portal-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.portal-card__tags span {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid rgba(23, 21, 24, 0.12);
+  background-color: rgba(255, 255, 255, 0.4);
+  color: var(--near-black);
+  border-radius: 2px;
+}
+
+.portal-card__action {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(23, 21, 24, 0.08);
+}
+
+.portal-card__action-text {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--deep-burgundy);
+}
+
+.portal-card__action-arrow {
+  font-size: 1.25rem;
+  color: var(--deep-burgundy);
+  transition: transform 0.4s var(--ease-out-expo);
+}
+
+.portal-card:hover .portal-card__action-arrow {
+  transform: translateX(6px);
+}
+
+.portal-card__accent-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background: linear-gradient(90deg, var(--deep-burgundy), var(--wine-red));
+  transition: width 0.5s var(--ease-out-expo);
+}
+
+.portal-card:hover .portal-card__accent-bar {
+  width: 100%;
+}
+
+/* ============================================================
+   PHILOSOPHY TEASER
+   ============================================================ */
+.home-philosophy {
+  padding: 6rem 0 8rem 0;
+  background-color: var(--lavender-grey);
+}
+
+.home-philosophy__container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 clamp(1.5rem, 4vw, 4rem);
+  text-align: center;
+}
+
+.home-philosophy__card {
+  border: 1px solid rgba(23, 21, 24, 0.1);
+  padding: clamp(2.5rem, 5vw, 4.5rem);
+  background-color: rgba(242, 234, 224, 0.45);
+  box-shadow: 0 12px 30px -10px rgba(23, 21, 24, 0.05);
+}
+
+.home-philosophy__tag {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--deep-burgundy);
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.home-philosophy__quote {
+  font-family: var(--font-serif);
+  font-size: clamp(1.8rem, 3.2vw, 2.8rem);
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--near-black);
+  margin-bottom: 1.5rem;
+}
+
+.home-philosophy__paragraph {
+  font-family: var(--font-sans);
+  font-size: clamp(0.95rem, 1.1vw, 1.05rem);
+  line-height: 1.75;
+  color: rgba(23, 21, 24, 0.8);
+  margin-bottom: 2.5rem;
+}
+
+.home-philosophy__links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.home-philosophy__btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.9rem 2rem;
+  background-color: var(--deep-burgundy);
+  color: var(--warm-ivory);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border: 1px solid var(--deep-burgundy);
+}
+
+.home-philosophy__btn:hover {
+  background-color: var(--wine-red);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+.home-philosophy__btn--ghost {
+  background-color: transparent;
+  color: var(--near-black);
+  border: 1px solid rgba(23, 21, 24, 0.25);
+}
+
+.home-philosophy__btn--ghost:hover {
+  background-color: rgba(23, 21, 24, 0.06);
+  border-color: var(--near-black);
+  color: var(--near-black);
+}
+
+/* ============================================================
+   RESPONSIVE MEDIA QUERIES
+   ============================================================ */
+@media (max-width: 1024px) {
+  .home-hero__container {
+    grid-template-columns: 1fr;
+    row-gap: 3.5rem;
+  }
+
+  .home-hero__left {
+    max-width: 720px;
+  }
+
+  .home-hero__right {
+    align-items: flex-start;
+    min-height: auto;
+  }
+
+  .home-hero__portrait-frame {
+    width: 100%;
+    max-width: 520px;
+    margin-top: 1rem;
+    margin-right: 0;
+  }
+
+  .home-hero__editorial-typo {
+    position: static;
+    margin-bottom: 1rem;
+    align-items: flex-start;
+  }
+
+  .home-hero__typo-line {
+    font-size: clamp(3.5rem, 8vw, 6rem);
+    text-align: left;
+  }
+
+  .home-hero__typo-amp {
+    align-self: flex-start;
+    margin-left: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-portals__grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .home-hero__landscape-frame {
+    max-width: 100%;
+  }
+
+  .home-hero__portrait-frame {
+    max-width: 100%;
+  }
+
+  .home-portals {
+    padding: 4rem 0;
+  }
+
+  .home-philosophy {
+    padding: 4rem 0 6rem 0;
+  }
+}

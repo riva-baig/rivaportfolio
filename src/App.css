@@ -1,0 +1,40 @@
+/* ============================================
+   APP-LEVEL STYLES
+   Page transition wrapper & loading states.
+   ============================================ */
+
+/* ---------- Page Loader ---------- */
+.page-loader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: var(--bg-primary);
+}
+
+.page-loader__spinner {
+  width: 32px;
+  height: 32px;
+  border: 2px solid var(--soft-beige);
+  border-top-color: var(--deep-burgundy);
+  border-radius: 50%;
+  animation: loader-spin 0.8s linear infinite;
+}
+
+@keyframes loader-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ---------- Page Transition Wrapper ---------- */
+.page-transition {
+  min-height: 100vh;
+  position: relative;
+  will-change: opacity, transform;
+}
+
+/* ---------- Scroll-locked body (lightbox open) ---------- */
+body.scroll-locked {
+  overflow: hidden;
+}

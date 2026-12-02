@@ -1,0 +1,7 @@
+/* ============================================
+   ANIMATED SECTION — Scroll-triggered Wrapper
+   ============================================ */
+
+.animated-section {
+  will-change: transform, opacity;
+}
